@@ -39,6 +39,8 @@
 * 执行时，平台创建的测试计划，必须指定vu和duration。而上传的测试计划，有一个默认的vu和duration【平台判断测试计划是否指定了vu和duration】
 
 
+修改springboot的barner  
+启动时可以指定端口
         // todo:wangc@2017/08/23 在启动时，校验jmeter版本，校验是否存在JMETER_HOME 这个环境变量；启动时校验os类型。
 
         // todo:wangc@2017/08/16 在执行时，可以输入命令行参数，直接传入运行时命令行
